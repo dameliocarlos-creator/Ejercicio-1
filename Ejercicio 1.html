@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1 - Día de la Semana</title>
+</head>
+<body>
+    <h1>Ejercicio 1: Días de la Semana</h1>
+    <p>Haz clic en el botón para ingresar un número del 1 al 7.</p>
+    
+    <button onclick="mostrarDia()">Ejecutar Programa</button>
+
+    <script>
+        function mostrarDia() {
+            let numero = prompt("Introduce un número del 1 al 7:");
+            let dia = parseInt(numero);
+
+            switch(dia) {
+                case 1: alert("Lunes"); break;
+                case 2: alert("Martes"); break;
+                case 3: alert("Miércoles"); break;
+                case 4: alert("Jueves"); break;
+                case 5: alert("Viernes"); break;
+                case 6: alert("Sábado"); break;
+                case 7: alert("Domingo"); break;
+                default: alert("Día no válido"); break;
+            }
+        }
+    </script>
+</body>
+</html>
